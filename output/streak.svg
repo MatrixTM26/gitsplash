@@ -14,7 +14,7 @@
       />
     </linearGradient>
     <linearGradient id="grad-accent" x1="0.5" y1="0" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#e06c6c"/><stop offset="50%" stop-color="#d6c85c"/><stop offset="100%" stop-color="#4d4dcb"/>
+      <stop offset="0%" stop-color="#e06c6c"/><stop offset="50%" stop-color="#d6c85c"/><stop offset="100%" stop-color="#cbcb4d"/>
       <animateTransform
         attributeName="gradientTransform"
         type="rotate"
@@ -75,7 +75,7 @@
       keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
     </g>
     <g transform="translate(0, 56)">
-      <g opacity="0"><rect x="16" y="4" width="149" height="64" rx="8" fill="#251d1d" stroke="#432d2d" stroke-width="0.5" opacity="0.85"/><text x="90.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#d6c85c" text-anchor="middle" dominant-baseline="middle">◎</text><text x="90.5" y="40" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">10,612</text><text x="90.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" letter-spacing="0.2">Total Contributions</text><animate attributeName="opacity" from="0" to="1"
+      <g opacity="0"><rect x="16" y="4" width="149" height="64" rx="8" fill="#251d1d" stroke="#432d2d" stroke-width="0.5" opacity="0.85"/><text x="90.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#d6c85c" text-anchor="middle" dominant-baseline="middle">◎</text><text x="90.5" y="40" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">10,084</text><text x="90.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" letter-spacing="0.2">Total Contributions</text><animate attributeName="opacity" from="0" to="1"
           dur="0.5s" begin="0.1s" fill="freeze" calcMode="spline"
           keySplines="0.4 0 0.2 1" keyTimes="0;1"/></g><g opacity="0"><rect x="173" y="4" width="149" height="64" rx="8" fill="#3b2626" stroke="#e06c6c" stroke-width="1" opacity="0.85"/><text x="247.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle" filter="url(#glow-filter)">⚑</text><text x="247.5" y="40" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle">0 days</text><text x="247.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" letter-spacing="0.2">Current Streak</text><rect x="173" y="4" width="149" height="64" rx="8"
           fill="none" stroke="#e06c6c" stroke-width="1" opacity="0">
@@ -83,10 +83,10 @@
             dur="2s" begin="0.7s" repeatCount="indefinite"/>
         </rect><animate attributeName="opacity" from="0" to="1"
           dur="0.5s" begin="0.2s" fill="freeze" calcMode="spline"
-          keySplines="0.4 0 0.2 1" keyTimes="0;1"/></g><g opacity="0"><rect x="330" y="4" width="149" height="64" rx="8" fill="#251d1d" stroke="#432d2d" stroke-width="0.5" opacity="0.85"/><text x="404.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#4d4dcb" text-anchor="middle" dominant-baseline="middle">★</text><text x="404.5" y="40" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">281 days</text><text x="404.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" letter-spacing="0.2">Longest Streak</text><animate attributeName="opacity" from="0" to="1"
+          keySplines="0.4 0 0.2 1" keyTimes="0;1"/></g><g opacity="0"><rect x="330" y="4" width="149" height="64" rx="8" fill="#251d1d" stroke="#432d2d" stroke-width="0.5" opacity="0.85"/><text x="404.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#cbcb4d" text-anchor="middle" dominant-baseline="middle">★</text><text x="404.5" y="40" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">248 days</text><text x="404.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" letter-spacing="0.2">Longest Streak</text><animate attributeName="opacity" from="0" to="1"
           dur="0.5s" begin="0.3s" fill="freeze" calcMode="spline"
           keySplines="0.4 0 0.2 1" keyTimes="0;1"/></g><g><rect x="16" y="82" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-09-05: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
@@ -95,8 +95,8 @@
            <animate attributeName="y" from="90" to="82"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="16" y="92" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-09-06: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-06: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -104,8 +104,8 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="16" y="102" width="8" height="8" rx="1.5"
-      fill="#e06d6c" opacity="0">
-      <title>2026-09-07: 4 contributions</title>
+      fill="#ac5757" opacity="0">
+      <title>2026-09-07: 2 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -113,8 +113,8 @@
            <animate attributeName="y" from="110" to="102"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="16" y="112" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
-      <title>2026-09-08: 3 contributions</title>
+      fill="#774242" opacity="0">
+      <title>2026-09-08: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -122,8 +122,8 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="16" y="122" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
-      <title>2026-09-09: 3 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-09: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -131,7 +131,7 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="16" y="132" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-09-10: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
@@ -140,8 +140,8 @@
            <animate attributeName="y" from="140" to="132"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="16" y="142" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
-      <title>2026-09-11: 2 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-11: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -149,8 +149,8 @@
            <animate attributeName="y" from="150" to="142"
             dur="0.3s" begin="0.4s" fill="freeze"/>
     </rect><rect x="26" y="82" width="8" height="8" rx="1.5"
-      fill="#938c92" opacity="0">
-      <title>2026-09-12: 10 contributions</title>
+      fill="#cfca52" opacity="0">
+      <title>2026-09-12: 8 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -158,8 +158,8 @@
            <animate attributeName="y" from="90" to="82"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="26" y="92" width="8" height="8" rx="1.5"
-      fill="#4e4eca" opacity="0">
-      <title>2026-09-13: 12 contributions</title>
+      fill="#cbcb4d" opacity="0">
+      <title>2026-09-13: 9 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -167,7 +167,7 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="26" y="102" width="8" height="8" rx="1.5"
-      fill="#d6c95c" opacity="0">
+      fill="#cfca52" opacity="0">
       <title>2026-09-14: 8 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
@@ -176,8 +176,8 @@
            <animate attributeName="y" from="110" to="102"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="26" y="112" width="8" height="8" rx="1.5"
-      fill="#dd8468" opacity="0">
-      <title>2026-09-15: 5 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-15: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -185,8 +185,8 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="26" y="122" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
-      <title>2026-09-16: 3 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-16: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -194,8 +194,8 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="26" y="132" width="8" height="8" rx="1.5"
-      fill="#e06d6c" opacity="0">
-      <title>2026-09-17: 4 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-17: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -203,8 +203,8 @@
            <animate attributeName="y" from="140" to="132"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="26" y="142" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-09-18: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-18: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -212,8 +212,8 @@
            <animate attributeName="y" from="150" to="142"
             dur="0.3s" begin="0.43000000000000005s" fill="freeze"/>
     </rect><rect x="36" y="82" width="8" height="8" rx="1.5"
-      fill="#e06d6c" opacity="0">
-      <title>2026-09-19: 4 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-19: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -221,8 +221,8 @@
            <animate attributeName="y" from="90" to="82"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="36" y="92" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
-      <title>2026-09-20: 3 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-20: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -230,8 +230,8 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="36" y="102" width="8" height="8" rx="1.5"
-      fill="#dd8468" opacity="0">
-      <title>2026-09-21: 5 contributions</title>
+      fill="#774242" opacity="0">
+      <title>2026-09-21: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -239,8 +239,8 @@
            <animate attributeName="y" from="110" to="102"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="36" y="112" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
-      <title>2026-09-22: 2 contributions</title>
+      fill="#774242" opacity="0">
+      <title>2026-09-22: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -248,8 +248,8 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="36" y="122" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
-      <title>2026-09-23: 3 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-23: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -257,8 +257,8 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="36" y="132" width="8" height="8" rx="1.5"
-      fill="#dd8468" opacity="0">
-      <title>2026-09-24: 5 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-24: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -266,8 +266,8 @@
            <animate attributeName="y" from="140" to="132"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="36" y="142" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-09-25: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-25: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.46s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -275,8 +275,8 @@
            <animate attributeName="y" from="150" to="142"
             dur="0.3s" begin="0.46s" fill="freeze"/>
     </rect><rect x="46" y="82" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-09-26: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-26: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -284,8 +284,8 @@
            <animate attributeName="y" from="90" to="82"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="46" y="92" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
-      <title>2026-09-27: 2 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-27: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -293,8 +293,8 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="46" y="102" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
-      <title>2026-09-28: 2 contributions</title>
+      fill="#774242" opacity="0">
+      <title>2026-09-28: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -302,8 +302,8 @@
            <animate attributeName="y" from="110" to="102"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="46" y="112" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
-      <title>2026-09-29: 2 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-09-29: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -311,7 +311,7 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="46" y="122" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-09-30: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
@@ -320,7 +320,7 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="46" y="132" width="8" height="8" rx="1.5"
-      fill="#e06d6c" opacity="0">
+      fill="#dd8c67" opacity="0">
       <title>2026-10-01: 4 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
@@ -329,8 +329,8 @@
            <animate attributeName="y" from="140" to="132"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="46" y="142" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
-      <title>2026-10-02: 2 contributions</title>
+      fill="#774242" opacity="0">
+      <title>2026-10-02: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.49s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -338,8 +338,8 @@
            <animate attributeName="y" from="150" to="142"
             dur="0.3s" begin="0.49s" fill="freeze"/>
     </rect><rect x="56" y="82" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-10-03: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-10-03: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.52s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -347,8 +347,8 @@
            <animate attributeName="y" from="90" to="82"
             dur="0.3s" begin="0.52s" fill="freeze"/>
     </rect><rect x="56" y="92" width="8" height="8" rx="1.5"
-      fill="#716dae" opacity="0">
-      <title>2026-10-04: 11 contributions</title>
+      fill="#cbcb4d" opacity="0">
+      <title>2026-10-04: 9 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.52s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -356,7 +356,7 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.52s" fill="freeze"/>
     </rect><rect x="56" y="102" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-10-05: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.52s" fill="freeze"/>
@@ -365,8 +365,8 @@
            <animate attributeName="y" from="110" to="102"
             dur="0.3s" begin="0.52s" fill="freeze"/>
     </rect><rect x="56" y="112" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
-      <title>2026-10-06: 3 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-10-06: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.52s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -374,8 +374,8 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.52s" fill="freeze"/>
     </rect><rect x="56" y="122" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-10-07: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-10-07: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.52s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -383,8 +383,8 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.52s" fill="freeze"/>
     </rect><rect x="56" y="132" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
-      <title>2026-10-08: 1 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-10-08: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.52s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -419,8 +419,8 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.55s" fill="freeze"/>
     </rect><rect x="66" y="102" width="8" height="8" rx="1.5"
-      fill="#dd8468" opacity="0">
-      <title>2026-10-12: 5 contributions</title>
+      fill="#291c1c" opacity="0">
+      <title>2026-10-12: 0 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.55s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
@@ -464,7 +464,7 @@
            <animate attributeName="y" from="150" to="142"
             dur="0.3s" begin="0.55s" fill="freeze"/>
     </rect><rect x="76" y="82" width="8" height="8" rx="1.5"
-      fill="#e06d6c" opacity="0">
+      fill="#dd8c67" opacity="0">
       <title>2026-10-17: 4 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.5800000000000001s" fill="freeze"/>
@@ -509,7 +509,7 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.5800000000000001s" fill="freeze"/>
     </rect><rect x="76" y="132" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
+      fill="#ac5757" opacity="0">
       <title>2026-10-22: 2 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.5800000000000001s" fill="freeze"/>
@@ -527,7 +527,7 @@
            <animate attributeName="y" from="150" to="142"
             dur="0.3s" begin="0.5800000000000001s" fill="freeze"/>
     </rect><rect x="86" y="82" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-10-24: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.61s" fill="freeze"/>
@@ -545,7 +545,7 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.61s" fill="freeze"/>
     </rect><rect x="86" y="102" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
+      fill="#e06d6c" opacity="0">
       <title>2026-10-26: 3 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.61s" fill="freeze"/>
@@ -554,7 +554,7 @@
            <animate attributeName="y" from="110" to="102"
             dur="0.3s" begin="0.61s" fill="freeze"/>
     </rect><rect x="86" y="112" width="8" height="8" rx="1.5"
-      fill="#dd8468" opacity="0">
+      fill="#d9aa61" opacity="0">
       <title>2026-10-27: 5 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.61s" fill="freeze"/>
@@ -608,7 +608,7 @@
            <animate attributeName="y" from="100" to="92"
             dur="0.3s" begin="0.64s" fill="freeze"/>
     </rect><rect x="96" y="102" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-11-02: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.64s" fill="freeze"/>
@@ -626,7 +626,7 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.64s" fill="freeze"/>
     </rect><rect x="96" y="122" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-11-04: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.64s" fill="freeze"/>
@@ -635,7 +635,7 @@
            <animate attributeName="y" from="130" to="122"
             dur="0.3s" begin="0.64s" fill="freeze"/>
     </rect><rect x="96" y="132" width="8" height="8" rx="1.5"
-      fill="#b95c5c" opacity="0">
+      fill="#e06d6c" opacity="0">
       <title>2026-11-05: 3 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.64s" fill="freeze"/>
@@ -725,7 +725,7 @@
            <animate attributeName="y" from="90" to="82"
             dur="0.3s" begin="0.7s" fill="freeze"/>
     </rect><rect x="116" y="92" width="8" height="8" rx="1.5"
-      fill="#924d4d" opacity="0">
+      fill="#ac5757" opacity="0">
       <title>2026-11-15: 2 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.7s" fill="freeze"/>
@@ -878,7 +878,7 @@
            <animate attributeName="y" from="120" to="112"
             dur="0.3s" begin="0.76s" fill="freeze"/>
     </rect><rect x="136" y="122" width="8" height="8" rx="1.5"
-      fill="#6a3d3d" opacity="0">
+      fill="#774242" opacity="0">
       <title>2026-12-02: 1 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.76s" fill="freeze"/>
