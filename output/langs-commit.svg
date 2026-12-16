@@ -78,9 +78,9 @@
       
     <g>
       <g opacity="0">
-        <path d="M 101.19992000159999 9.011999600005332 A 60 60 0 1 1 58.19733327751471 112.04110889473947 L 73.52497774242599 96.25936896666832 A 38 38 0 1 0 100.75994933434666 31.007599746670046 Z"
+        <path d="M 101.19992000159999 9.011999600005332 A 60 60 0 1 1 58.249495748938685 112.09170911883295 L 73.55801397432784 96.29141577526087 A 38 38 0 1 0 100.75994933434666 31.007599746670046 Z"
             fill="#555555" opacity="0.3"/>
-        <path d="M 101.19992000159999 5.011999600005332 A 60 60 0 1 1 58.19733327751471 108.04110889473947 L 73.52497774242599 92.25936896666832 A 38 38 0 1 0 100.75994933434666 27.007599746670046 Z" fill="#555555" 
+        <path d="M 101.19992000159999 5.011999600005332 A 60 60 0 1 1 58.249495748938685 108.09170911883295 L 73.55801397432784 92.29141577526087 A 38 38 0 1 0 100.75994933434666 27.007599746670046 Z" fill="#555555" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -91,7 +91,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 56.50958566482433 106.33501978897249 A 60 60 0 0 1 78.75108357436731 8.888650428487487 L 86.54235293043263 29.462811938042073 A 38 38 0 0 0 72.45607092105541 91.17884586634923 Z" fill="#f1e05a" 
+        <path d="M 56.55968294256367 106.38766548078553 A 60 60 0 0 1 78.75699445571404 8.886412381265117 L 86.5460964886189 29.461394508134575 A 38 38 0 0 0 72.48779919695698 91.21218813783084 Z" fill="#f1e05a" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -102,7 +102,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 81.01193595075583 8.083803503204813 A 60 60 0 0 1 91.9711798929212 5.539609422001213 L 94.9150805988501 27.3417526339341 A 38 38 0 0 0 87.97422610214535 28.953075552029716 Z" fill="#b07219" 
+        <path d="M 81.01793160204625 8.081803618391028 A 60 60 0 0 1 91.97327168758893 5.539327008528247 L 94.91640540213966 27.34157377206789 A 38 38 0 0 0 87.97802334796262 28.951808958314317 Z" fill="#b07219" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -113,7 +113,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 94.35538352233638 5.266104221973869 A 60 60 0 0 1 95.93802321189264 5.137655036134134 L 97.42741470086534 27.087181522884947 A 38 38 0 0 0 96.42507623081305 27.168532673916786 Z" fill="#00ADD8" 
+        <path d="M 94.35748493731825 5.26590568387757 A 60 60 0 0 1 95.93890365775712 5.13759529972905 L 97.42797231657951 27.087143689828395 A 38 38 0 0 0 96.42640712696823 27.168406933122462 Z" fill="#00ADD8" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -124,7 +124,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 98.33512767802426 5.023102779890998 A 60 60 0 0 1 97.05889703907415 5.072127408248228 L 98.1373014580803 27.045680691890546 A 38 38 0 0 0 98.9455808627487 27.01463176059763 Z" fill="#3572A5" 
+        <path d="M 98.33600980844503 5.023078299712573 A 60 60 0 0 1 97.05943303126958 5.072101105558424 L 98.13764091980407 27.04566403352034 A 38 38 0 0 0 98.94613954534852 27.01461625648463 Z" fill="#3572A5" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -135,7 +135,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 99.45772533190753 5.002450565174371 A 60 60 0 0 1 98.14210158806348 5.02877178603957 L 98.82333100577354 27.018222131158396 A 38 38 0 0 0 99.65655937687477 27.001552024610433 Z" fill="#4F5D95" 
+        <path d="M 99.45826194719342 5.002445717494936 A 60 60 0 0 1 98.14230422046123 5.028765508865135 L 98.82345933962544 27.018218155614584 A 38 38 0 0 0 99.65689923322249 27.001548954413458 Z" fill="#4F5D95" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -146,7 +146,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 100.54179719525868 5.002446251541137 A 60 60 0 0 1 98.5291257112991 5.018031635942137 L 99.06844628382277 27.011420036096688 A 38 38 0 0 0 100.34313822366383 27.00154929264272 Z" fill="#6E4C13" 
+        <path d="M 100.54199991659215 5.002448082522456 A 60 60 0 0 1 98.52920916310839 5.018029589599884 L 99.06849913663531 27.011418740079925 A 38 38 0 0 0 100.34326661384169 27.00155045226422 Z" fill="#6E4C13" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -157,7 +157,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 100.92894123192755 5.007191529420588 A 60 60 0 0 1 98.80007999840008 5.011999600005332 L 99.24005066565338 27.007599746670046 A 38 38 0 0 0 100.58832944688744 27.004554635299705 Z" fill="#3178c6" 
+        <path d="M 100.92902469881615 5.007192821897476 A 60 60 0 0 1 98.80007999840008 5.011999600005332 L 99.24005066565338 27.007599746670046 A 38 38 0 0 0 100.58838230925022 27.0045554538684 Z" fill="#3178c6" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -168,7 +168,7 @@
       </g></g>
     <g>
     <text x="100" y="57" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">C</text>
-    <text x="100" y="73" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle">62.6%</text></g>
+    <text x="100" y="73" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle">62.5%</text></g>
     <g><g opacity="0"><circle cx="191" cy="11" r="5" fill="#555555"/><text x="201" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">C</text><text x="327" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">62.6%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.3s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="11" r="5" fill="#f1e05a"/><text x="351" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">JavaScript</text><text x="477" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">32.0%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.35s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="29" r="5" fill="#b07219"/><text x="201" y="30" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Java</text><text x="327" y="30" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">3.6%</text><animate attributeName="opacity" from="0" to="1"
@@ -179,6 +179,6 @@
           dur="0.4s" begin="0.6000000000000001s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="65" r="5" fill="#3178c6"/><text x="351" y="66" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">TypeScript</text><text x="477" y="66" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">0.1%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.65s" fill="freeze"/></g></g>
     </g>
-    <text x="247.5" y="190" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.5">8 languages · 9,737 total commits</text>
+    <text x="247.5" y="190" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.5">8 languages · 9,740 total commits</text>
   </g>
 </svg>
