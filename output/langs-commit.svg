@@ -78,9 +78,9 @@
       
     <g>
       <g opacity="0">
-        <path d="M 101.19992000159999 9.011999600005332 A 60 60 0 1 1 67.54929497822675 119.46733343054555 L 79.44788681954361 100.96264450601218 A 38 38 0 1 0 100.75994933434666 31.007599746670046 Z"
+        <path d="M 101.19992000159999 9.011999600005332 A 60 60 0 1 1 67.56766291711806 119.47913936808274 L 79.4595198475081 100.97012159978573 A 38 38 0 1 0 100.75994933434666 31.007599746670046 Z"
             fill="#555555" opacity="0.3"/>
-        <path d="M 101.19992000159999 5.011999600005332 A 60 60 0 1 1 67.54929497822675 115.46733343054555 L 79.44788681954361 96.96264450601218 A 38 38 0 1 0 100.75994933434666 27.007599746670046 Z" fill="#555555" 
+        <path d="M 101.19992000159999 5.011999600005332 A 60 60 0 1 1 67.56766291711806 115.47913936808274 L 79.4595198475081 96.97012159978573 A 38 38 0 1 0 100.75994933434666 27.007599746670046 Z" fill="#555555" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -90,9 +90,9 @@
         </path>
       </g>
       <g opacity="0">
-        <path d="M 65.55709701895786 118.12928285898867 A 60 60 0 0 1 63.177269084185696 21.628209998971613 L 76.67893708665093 38.99786633268202 A 38 38 0 0 0 78.18616144533998 100.11521247735949 Z"
+        <path d="M 65.57497815387563 118.1418138746817 A 60 60 0 0 1 63.18022817872805 21.625910003151844 L 76.6808111798611 38.996409668662835 A 38 38 0 0 0 78.19748616412123 100.12314878729842 Z"
             fill="#f1e05a" opacity="0.3"/>
-        <path d="M 65.55709701895786 114.12928285898867 A 60 60 0 0 1 63.177269084185696 17.628209998971613 L 76.67893708665093 34.99786633268202 A 38 38 0 0 0 78.18616144533998 96.11521247735949 Z" fill="#f1e05a" 
+        <path d="M 65.57497815387563 114.1418138746817 A 60 60 0 0 1 63.18022817872805 17.625910003151844 L 76.6808111798611 34.996409668662835 A 38 38 0 0 0 78.19748616412123 96.12314878729842 Z" fill="#f1e05a" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -103,7 +103,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 65.10108968274 16.19358588599401 A 60 60 0 0 1 79.93481403734879 8.454546493248245 L 87.2920488903209 29.187879445723887 A 38 38 0 0 0 77.89735679906866 34.08927106112954 Z" fill="#000080" 
+        <path d="M 65.1041383856238 16.19140606214613 A 60 60 0 0 1 79.93658344625021 8.453918648674524 L 87.29316951595847 29.1874818108272 A 38 38 0 0 0 77.89928764422841 34.087890506025886 Z" fill="#000080" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -114,7 +114,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 82.21207908296277 7.697383397882874 A 60 60 0 0 1 92.5343763412883 5.466274571580158 L 95.27177168281592 27.295307228667433 A 38 38 0 0 0 88.7343167525431 28.708342818659155 Z" fill="#b07219" 
+        <path d="M 82.2138721836123 7.696826813001714 A 60 60 0 0 1 92.53498427505572 5.46619833887361 L 95.27215670753529 27.295258947953286 A 38 38 0 0 0 88.73545238295445 28.70799031490108 Z" fill="#b07219" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -125,7 +125,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 94.9210620854569 5.21534988259765 A 60 60 0 0 1 96.33972125486143 5.111751073287451 L 97.68182346141224 27.07077567974872 A 38 38 0 0 0 96.78333932078937 27.136388258978513 Z" fill="#00ADD8" 
+        <path d="M 94.92167258143732 5.215298021735741 A 60 60 0 0 1 96.33996086946823 5.111736428888037 L 97.68197521732988 27.070766404962427 A 38 38 0 0 0 96.78372596824364 27.13635541376597 Z" fill="#00ADD8" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -136,7 +136,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 98.73754028763122 5.013283174734049 A 60 60 0 0 1 97.40413872181307 5.056180433472463 L 98.35595452381494 27.03558094119923 A 38 38 0 0 0 99.20044218216644 27.008412677331563 Z" fill="#3572A5" 
+        <path d="M 98.73778029619167 5.013278124077175 A 60 60 0 0 1 97.40427474872804 5.056174542994768 L 98.35604067419443 27.035577210563353 A 38 38 0 0 0 99.20059418758807 27.00840947858221 Z" fill="#3572A5" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -147,7 +147,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 99.80332856702763 5.000322331303707 A 60 60 0 0 1 98.43263310992828 5.020475485113202 L 99.00733430295458 27.01296780723836 A 38 38 0 0 0 99.87544142578417 27.000204143159017 Z" fill="#4F5D95" 
+        <path d="M 99.80346472069186 5.0003218851635225 A 60 60 0 0 1 98.4326689278053 5.020474549141916 L 99.00735698761002 27.012967214456545 A 38 38 0 0 0 99.87552765643818 27.000203860603563 Z" fill="#4F5D95" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -158,7 +158,7 @@
       </g>
       <g opacity="0">
         
-        <path d="M 100.83242808644461 5.005774748890218 A 60 60 0 0 1 98.80007999839998 5.011999600005332 L 99.24005066565331 27.007599746670046 A 38 38 0 0 0 100.52720445474826 27.003657340963805 Z" fill="#6E4C13" 
+        <path d="M 100.83246391310003 5.005775246000667 A 60 60 0 0 1 98.80007999840004 5.011999600005332 L 99.24005066565336 27.007599746670046 A 38 38 0 0 0 100.52722714496335 27.003657655800424 Z" fill="#6E4C13" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
@@ -169,7 +169,7 @@
       </g></g>
     <g>
     <text x="100" y="57" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">C</text>
-    <text x="100" y="73" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle">59.4%</text></g>
+    <text x="100" y="73" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle">59.3%</text></g>
     <g><g opacity="0"><circle cx="191" cy="11" r="5" fill="#555555"/><text x="201" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">C</text><text x="327" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">59.4%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.3s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="11" r="5" fill="#f1e05a"/><text x="351" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">JavaScript</text><text x="477" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">30.4%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.35s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="29" r="5" fill="#000080"/><text x="201" y="30" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Lua</text><text x="327" y="30" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">5.1%</text><animate attributeName="opacity" from="0" to="1"
@@ -180,6 +180,6 @@
           dur="0.4s" begin="0.6000000000000001s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="65" r="5" fill="#6E4C13"/><text x="351" y="66" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Assembly</text><text x="477" y="66" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">0.1%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.65s" fill="freeze"/></g></g>
     </g>
-    <text x="247.5" y="190" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.5">8 languages · 10,257 total commits</text>
+    <text x="247.5" y="190" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.5">8 languages · 10,258 total commits</text>
   </g>
 </svg>
