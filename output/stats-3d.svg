@@ -66,7 +66,7 @@
       stroke="url(#grad-accent)" stroke-width="1" opacity="0.5"/>
     
     <g id="title-section" opacity="0">
-      <text x="20" y="36" font-size="18" dominant-baseline="middle">◈</text><text x="42" y="36" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start" dominant-baseline="middle" letter-spacing="0.5">3D Contribution Topography</text><text x="42" y="50" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle" opacity="0.8">10,663 contributions · 2026</text>
+      <text x="20" y="36" font-size="18" dominant-baseline="middle">◈</text><text x="42" y="36" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start" dominant-baseline="middle" letter-spacing="0.5">3D Contribution Topography</text><text x="42" y="50" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle" opacity="0.8">10,686 contributions · 2026</text>
       <line id="title-line" x1="16" y1="52" x2="479" y2="52"
         stroke="url(#grad-accent)" stroke-width="1" opacity="0.4"/>
       
@@ -437,12 +437,12 @@
         dur="0.3s" begin="0.51s" fill="freeze"/>
     </g>
     <g opacity="0"  style="cursor:pointer">
-      <title>152 contributions</title>
-      <polygon points="360.0,295.5 364.5,293.3 364.5,269.6 360.0,271.9" fill="#797034" stroke="#797034" stroke-width="0.3"/>
-      <polygon points="355.5,293.3 360.0,295.5 360.0,271.9 355.5,269.6" fill="#9d9143" stroke="#9d9143" stroke-width="0.3"/>
-      <polygon points="360.0,267.4 364.5,269.6 360.0,271.9 355.5,269.6" fill="#d0c790" stroke="#d0c790" stroke-width="0.3"/>
+      <title>151 contributions</title>
+      <polygon points="360.0,295.5 364.5,293.3 364.5,269.8 360.0,272.0" fill="#7c7231" stroke="#7c7231" stroke-width="0.3"/>
+      <polygon points="355.5,293.3 360.0,295.5 360.0,272.0 355.5,269.8" fill="#a09440" stroke="#a09440" stroke-width="0.3"/>
+      <polygon points="360.0,267.5 364.5,269.8 360.0,272.0 355.5,269.8" fill="#d2c98e" stroke="#d2c98e" stroke-width="0.3"/>
       <animateTransform attributeName="transform" type="translate"
-        from="0 23.62694300518135" to="0 0"
+        from="0 23.471502590673577" to="0 0"
         dur="0.4s" begin="0.5249999999999999s" fill="freeze" calcMode="spline"
         keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
        <animate attributeName="opacity" from="0" to="1"
@@ -1660,13 +1660,13 @@
        <animate attributeName="opacity" from="0" to="1"
         dur="0.3s" begin="0.48999999999999994s" fill="freeze"/>
     </g>
-    <g opacity="0" filter="url(#glow-filter)" style="cursor:pointer">
-      <title>166 contributions</title>
-      <polygon points="369.0,291.0 373.5,288.8 373.5,262.9 369.0,265.2" fill="#59534f" stroke="#59534f" stroke-width="0.3"/>
-      <polygon points="364.5,288.8 369.0,291.0 369.0,265.2 364.5,262.9" fill="#746c67" stroke="#746c67" stroke-width="0.3"/>
-      <polygon points="369.0,260.7 373.5,262.9 369.0,265.2 364.5,262.9" fill="#b2aca9" stroke="#b2aca9" stroke-width="0.3"/>
+    <g opacity="0"  style="cursor:pointer">
+      <title>161 contributions</title>
+      <polygon points="369.0,291.0 373.5,288.8 373.5,263.7 369.0,266.0" fill="#635c45" stroke="#635c45" stroke-width="0.3"/>
+      <polygon points="364.5,288.8 369.0,291.0 369.0,266.0 364.5,263.7" fill="#81785a" stroke="#81785a" stroke-width="0.3"/>
+      <polygon points="369.0,261.5 373.5,263.7 369.0,266.0 364.5,263.7" fill="#bcb59f" stroke="#bcb59f" stroke-width="0.3"/>
       <animateTransform attributeName="transform" type="translate"
-        from="0 25.803108808290155" to="0 0"
+        from="0 25.025906735751295" to="0 0"
         dur="0.4s" begin="0.505s" fill="freeze" calcMode="spline"
         keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
        <animate attributeName="opacity" from="0" to="1"
@@ -3773,6 +3773,18 @@
         dur="0.3s" begin="0.775s" fill="freeze"/>
     </g>
     <g opacity="0"  style="cursor:pointer">
+      <title>30 contributions</title>
+      <polygon points="477.0,331.5 481.5,329.3 481.5,324.6 477.0,326.8" fill="#512929" stroke="#512929" stroke-width="0.3"/>
+      <polygon points="472.5,329.3 477.0,331.5 477.0,326.8 472.5,324.6" fill="#733a3a" stroke="#733a3a" stroke-width="0.3"/>
+      <polygon points="477.0,322.3 481.5,324.6 477.0,326.8 472.5,324.6" fill="#b97474" stroke="#b97474" stroke-width="0.3"/>
+      <animateTransform attributeName="transform" type="translate"
+        from="0 4.66321243523316" to="0 0"
+        dur="0.4s" begin="0.79s" fill="freeze" calcMode="spline"
+        keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+       <animate attributeName="opacity" from="0" to="1"
+        dur="0.3s" begin="0.79s" fill="freeze"/>
+    </g>
+    <g opacity="0"  style="cursor:pointer">
       <title>8 contributions</title>
       <polygon points="247.5,212.3 252.0,210.0 252.0,207.0 247.5,209.3" fill="#0d0808" stroke="#0d0808" stroke-width="0.3"/>
       <polygon points="243.0,210.0 247.5,212.3 247.5,209.3 243.0,207.0" fill="#2d1a1a" stroke="#2d1a1a" stroke-width="0.3"/>
@@ -4157,12 +4169,12 @@
         dur="0.3s" begin="0.46499999999999997s" fill="freeze"/>
     </g>
     <g opacity="0"  style="cursor:pointer">
-      <title>144 contributions</title>
-      <polygon points="391.5,284.3 396.0,282.0 396.0,259.6 391.5,261.9" fill="#8f8224" stroke="#8f8224" stroke-width="0.3"/>
-      <polygon points="387.0,282.0 391.5,284.3 391.5,261.9 387.0,259.6" fill="#b8a82e" stroke="#b8a82e" stroke-width="0.3"/>
-      <polygon points="391.5,257.4 396.0,259.6 391.5,261.9 387.0,259.6" fill="#e0d685" stroke="#e0d685" stroke-width="0.3"/>
+      <title>143 contributions</title>
+      <polygon points="391.5,284.3 396.0,282.0 396.0,259.8 391.5,262.0" fill="#8f8124" stroke="#8f8124" stroke-width="0.3"/>
+      <polygon points="387.0,282.0 391.5,284.3 391.5,262.0 387.0,259.8" fill="#b8a52e" stroke="#b8a52e" stroke-width="0.3"/>
+      <polygon points="391.5,257.5 396.0,259.8 391.5,262.0 387.0,259.8" fill="#e0d485" stroke="#e0d485" stroke-width="0.3"/>
       <animateTransform attributeName="transform" type="translate"
-        from="0 22.383419689119172" to="0 0"
+        from="0 22.2279792746114" to="0 0"
         dur="0.4s" begin="0.48s" fill="freeze" calcMode="spline"
         keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
        <animate attributeName="opacity" from="0" to="1"
@@ -4417,9 +4429,9 @@
       width="10" height="10"
       rx="2" fill="#975d9c" opacity="0.9"/><rect x="466" y="182"
       width="10" height="10"
-      rx="2" fill="#4d4dcb" opacity="0.9"/><text x="410" y="187" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">Less</text><text x="483" y="187" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">More</text><text x="446.5" y="200" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.6">max 193/day</text></g><g opacity="0"><text x="16" y="144" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e06c6c" text-anchor="start" filter="url(#glow-filter)">⚑</text><text x="34" y="144" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">Current Streak</text><text x="34" y="158" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start">3d</text><animate attributeName="opacity" from="0" to="1"
+      rx="2" fill="#4d4dcb" opacity="0.9"/><text x="410" y="187" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">Less</text><text x="483" y="187" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">More</text><text x="446.5" y="200" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.6">max 193/day</text></g><g opacity="0"><text x="16" y="144" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e06c6c" text-anchor="start" filter="url(#glow-filter)">⚑</text><text x="34" y="144" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">Current Streak</text><text x="34" y="158" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start">4d</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.6s" fill="freeze"/></g><g opacity="0"><text x="136" y="144" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e06c6c" text-anchor="start" filter="url(#glow-filter)">◈</text><text x="154" y="144" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">Longest Streak</text><text x="154" y="158" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start">281d</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.7s" fill="freeze"/></g><g opacity="0"><text x="256" y="144" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e06c6c" text-anchor="start" filter="url(#glow-filter)">✦</text><text x="274" y="144" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">Total</text><text x="274" y="158" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start">10,663</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.7s" fill="freeze"/></g><g opacity="0"><text x="256" y="144" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e06c6c" text-anchor="start" filter="url(#glow-filter)">✦</text><text x="274" y="144" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle">Total</text><text x="274" y="158" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start">10,686</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.8s" fill="freeze"/></g>
     </g>
     
