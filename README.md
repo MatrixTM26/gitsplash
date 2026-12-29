@@ -10,3 +10,7 @@ Turn your git activities into stats card image
 ![](./output/langs-commit.svg)
 
 ![](./output/orgs.svg)
+
+## Contact
+
+[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
