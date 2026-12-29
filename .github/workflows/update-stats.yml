@@ -60,7 +60,7 @@ jobs:
         run: npm install --legacy-peer-deps   # ✅ fix peer dep conflict
 
       - name: Restore API Cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .cache/
           key: github-api-cache-${{ github.repository_owner }}-${{ github.run_id }}
