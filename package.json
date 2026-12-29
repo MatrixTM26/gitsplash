@@ -33,7 +33,7 @@
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
-    "@types/node": "^20.14.0",
+    "@types/node": "^26.6.12",
     "tsx": "^4.15.7",
     "typescript": "^5.4.5"
   },
