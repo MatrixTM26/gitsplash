@@ -13,4 +13,4 @@ Turn your git activities into stats card image
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
