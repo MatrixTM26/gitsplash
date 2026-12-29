@@ -4,7 +4,7 @@
   <title>Most Used Languages</title>
   <defs>
     <linearGradient id="grad-bg" x1="0.85" y1="0.15" x2="0.15" y2="0.85" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#171111"/><stop offset="50%" stop-color="#271818"/><stop offset="100%" stop-color="#221c16"/>
+      <stop offset="0%" stop-color="#171711"/><stop offset="50%" stop-color="#282717"/><stop offset="100%" stop-color="#202216"/>
       <animateTransform
         attributeName="gradientTransform"
         type="rotate"
@@ -14,7 +14,7 @@
       />
     </linearGradient>
     <linearGradient id="grad-accent" x1="0.5" y1="0" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#e06c6c"/><stop offset="50%" stop-color="#d6c85c"/><stop offset="100%" stop-color="#4d4dcb"/>
+      <stop offset="0%" stop-color="#f1df5b"/><stop offset="50%" stop-color="#a7d65c"/><stop offset="100%" stop-color="#4db2cb"/>
       <animateTransform
         attributeName="gradientTransform"
         type="rotate"
@@ -24,10 +24,10 @@
       />
     </linearGradient>
     <linearGradient id="grad-chart" x1="0.5" y1="0" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#e06c6c" stop-opacity="0.9"/><stop offset="100%" stop-color="#d6c85c" stop-opacity="0.7"/>
+      <stop offset="0%" stop-color="#f1df5b" stop-opacity="0.9"/><stop offset="100%" stop-color="#a7d65c" stop-opacity="0.7"/>
     </linearGradient>
     <radialGradient id="grad-glow" cx="0.5" cy="0.5" r="0.6" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#e06c6c" stop-opacity="0.3"/><stop offset="100%" stop-color="#e06c6c" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f1df5b" stop-opacity="0.3"/><stop offset="100%" stop-color="#f1df5b" stop-opacity="0"/>
     </radialGradient>
     <filter id="drop-shadow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
@@ -59,14 +59,14 @@
     </filter></defs>
   <g clip-path="url(#card-clip)">
     <rect x="0" y="0" width="495" height="200" rx="12" ry="12" fill="url(#grad-bg)" clip-path="url(#card-clip)"/>
-    <g opacity="1"><line x1="40" y1="0" x2="40" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="80" y1="0" x2="80" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="120" y1="0" x2="120" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="160" y1="0" x2="160" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="200" y1="0" x2="200" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="240" y1="0" x2="240" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="280" y1="0" x2="280" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="320" y1="0" x2="320" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="360" y1="0" x2="360" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="400" y1="0" x2="400" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="440" y1="0" x2="440" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="480" y1="0" x2="480" y2="200" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="0" y1="40" x2="495" y2="40" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="0" y1="80" x2="495" y2="80" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="0" y1="120" x2="495" y2="120" stroke="#432d2d" stroke-width="1" opacity="0.08"/><line x1="0" y1="160" x2="495" y2="160" stroke="#432d2d" stroke-width="1" opacity="0.08"/></g>
+    <g opacity="1"><line x1="40" y1="0" x2="40" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="80" y1="0" x2="80" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="120" y1="0" x2="120" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="160" y1="0" x2="160" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="200" y1="0" x2="200" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="240" y1="0" x2="240" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="280" y1="0" x2="280" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="320" y1="0" x2="320" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="360" y1="0" x2="360" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="400" y1="0" x2="400" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="440" y1="0" x2="440" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="480" y1="0" x2="480" y2="200" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="0" y1="40" x2="495" y2="40" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="0" y1="80" x2="495" y2="80" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="0" y1="120" x2="495" y2="120" stroke="#43412d" stroke-width="1" opacity="0.08"/><line x1="0" y1="160" x2="495" y2="160" stroke="#43412d" stroke-width="1" opacity="0.08"/></g>
     
     <rect x="0.5" y="0.5" width="494" height="199"
       rx="11.5" fill="none"
       stroke="url(#grad-accent)" stroke-width="1" opacity="0.5"/>
     
     <g id="title-section" opacity="0">
-      <text x="20" y="36" font-size="18" dominant-baseline="middle">◈</text><text x="42" y="36" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start" dominant-baseline="middle" letter-spacing="0.5">Most Used Languages</text><text x="42" y="50" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="start" dominant-baseline="middle" opacity="0.8">by commit count · this year</text>
+      <text x="20" y="36" font-size="18" dominant-baseline="middle">◈</text><text x="42" y="36" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="start" dominant-baseline="middle" letter-spacing="0.5">Most Used Languages</text><text x="42" y="50" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="start" dominant-baseline="middle" opacity="0.8">by commit count · this year</text>
       <line id="title-line" x1="16" y1="52" x2="479" y2="52"
         stroke="url(#grad-accent)" stroke-width="1" opacity="0.4"/>
       
@@ -78,108 +78,107 @@
       
     <g>
       <g opacity="0">
-        <path d="M 101.19992000159999 9.011999600005332 A 60 60 0 1 1 67.67691508448507 119.5491659826788 L 79.52871288684055 101.0144717890299 A 38 38 0 1 0 100.75994933434666 31.007599746670046 Z"
-            fill="#555555" opacity="0.3"/>
-        <path d="M 101.19992000159999 5.011999600005332 A 60 60 0 1 1 67.67691508448507 115.5491659826788 L 79.52871288684055 97.0144717890299 A 38 38 0 1 0 100.75994933434666 27.007599746670046 Z" fill="#555555" 
+        <path d="M 101.19992000159999 9.011999600005332 A 60 60 0 1 1 58.67228330263507 25.5026456829574 L 73.82577942500221 41.451675599206354 A 38 38 0 1 0 100.75994933434666 31.007599746670046 Z"
+            fill="#f1e05a" opacity="0.3"/>
+        <path d="M 101.19992000159999 5.011999600005332 A 60 60 0 1 1 58.67228330263507 21.5026456829574 L 73.82577942500221 37.451675599206354 A 38 38 0 1 0 100.75994933434666 27.007599746670046 Z" fill="#f1e05a" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>C: 59.4%</title>
+          <title>JavaScript: 88.2%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
-        <path d="M 65.68134261346866 118.21615339688665 A 60 60 0 0 1 62.95229305056426 21.80394709524184 L 76.53645226535737 39.10916649365316 A 38 38 0 0 0 78.26485032186349 100.17023048469488 Z"
-            fill="#f1e05a" opacity="0.3"/>
-        <path d="M 65.68134261346866 114.21615339688665 A 60 60 0 0 1 62.95229305056426 17.80394709524184 L 76.53645226535737 35.10916649365316 A 38 38 0 0 0 78.26485032186349 96.17023048469488 Z" fill="#f1e05a" 
+        
+        <path d="M 60.444771305956934 19.88477105275922 A 60 60 0 0 1 72.16606880738581 11.846709656270392 L 82.37184357801101 31.33624944897125 A 38 38 0 0 0 74.94835516043939 36.42702166674751 Z" fill="#b07219" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>JavaScript: 30.4%</title>
+          <title>Java: 4.4%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.05s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
         
-        <path d="M 64.86926599647757 16.360185769539044 A 60 60 0 0 1 79.64490868918773 8.558257842900574 L 87.1084421698189 29.253563300503693 A 38 38 0 0 0 77.75053513110245 34.19478432070807 Z" fill="#000080" 
+        <path d="M 74.31389767422013 10.776166242974242 A 60 60 0 0 1 82.72219736667017 7.54151467221137 L 89.05739166555779 28.609625959067202 A 38 38 0 0 0 83.73213519367275 30.658238620550357 Z" fill="#00ADD8" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>Lua: 5.1%</title>
+          <title>Go: 3.0%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.1s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
         
-        <path d="M 81.91825828033848 7.789418667667327 A 60 60 0 0 1 92.03196796402516 5.531432962667758 L 94.95357971054926 27.33657420968958 A 38 38 0 0 0 88.54823024421437 28.76663182285597 Z" fill="#b07219" 
+        <path d="M 85.03374433754023 6.8965475083804435 A 60 60 0 0 1 89.56986554409178 5.913518506923467 L 93.3942481779248 27.57856172105153 A 38 38 0 0 0 90.52137141377547 28.20114675530761 Z" fill="#555555" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>Java: 3.4%</title>
+          <title>C: 1.9%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.15000000000000002s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
         
-        <path d="M 94.41644994063194 5.260365177425712 A 60 60 0 0 1 95.90297646486788 5.140043450127919 L 97.40521842774966 27.088694185081017 A 38 38 0 0 0 96.46375162906689 27.164897945702947 Z" fill="#00ADD8" 
+        <path d="M 91.94103759350713 5.543687257527189 A 60 60 0 0 1 93.79594260349408 5.321614701628697 L 96.07076364887959 27.20368931103151 A 38 38 0 0 0 94.89599047588786 27.344335263100554 Z" fill="#3572A5" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>Go: 1.0%</title>
+          <title>Python: 1.1%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.2s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
         
-        <path d="M 98.30001345357363 5.024087787329407 A 60 60 0 0 1 97.36909254579179 5.057708369070575 L 98.3337586123348 27.0365486337447 A 38 38 0 0 0 98.92334185392997 27.015255598641957 Z" fill="#3572A5" 
+        <path d="M 96.18740408109569 5.121254919970525 A 60 60 0 0 1 96.77414847005076 5.086780407770405 L 97.95696069769882 27.054960924921254 A 38 38 0 0 0 97.58535591802728 27.076794782648 Z" fill="#4F5D95" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>Python: 0.4%</title>
+          <title>PHP: 0.8%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.25s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
         
-        <path d="M 99.76824932308186 5.00044757147144 A 60 60 0 0 1 98.39636371033843 5.0214342398012946 L 98.98436368321434 27.01357501854082 A 38 38 0 0 0 99.85322457128518 27.000283461931907 Z" fill="#4F5D95" 
+        <path d="M 99.17261856767306 5.0057049381739915 A 60 60 0 0 1 98.05340198666033 5.031585345496566 L 98.76715459155155 27.020004052147826 A 38 38 0 0 0 99.47599175952627 27.0036131275102 Z" fill="#dea584" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>PHP: 0.3%</title>
+          <title>Rust: 0.3%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.30000000000000004s" fill="freeze"/>
         </path>
       </g>
       <g opacity="0">
         
-        <path d="M 100.7961493585443 5.005282347535882 A 60 60 0 0 1 98.80007999840004 5.011999600005332 L 99.24005066565336 27.007599746670046 A 38 38 0 0 0 100.50422792707805 27.00334548677273 Z" fill="#dea584" 
+        <path d="M 100.4530560317065 5.001710522447937 A 60 60 0 0 1 98.80007999840004 5.011999600005332 L 99.24005066565336 27.007599746670046 A 38 38 0 0 0 100.28693548674745 27.001083330883695 Z" fill="#89e051" 
       style="cursor:pointer"
       onmouseenter="this.style.opacity='0.85'"
       onmouseleave="this.style.opacity='1'">
-          <title>Rust: 0.1%</title>
+          <title>Shell: 0.2%</title>
           <animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.35000000000000003s" fill="freeze"/>
         </path>
       </g></g>
     <g>
-    <text x="100" y="57" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">C</text>
-    <text x="100" y="73" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e06c6c" text-anchor="middle" dominant-baseline="middle">59.2%</text></g>
-    <g><g opacity="0"><circle cx="191" cy="11" r="5" fill="#555555"/><text x="201" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">C</text><text x="327" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">59.4%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.3s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="11" r="5" fill="#f1e05a"/><text x="351" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">JavaScript</text><text x="477" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">30.4%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.35s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="29" r="5" fill="#000080"/><text x="201" y="30" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Lua</text><text x="327" y="30" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">5.1%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.4s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="29" r="5" fill="#b07219"/><text x="351" y="30" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Java</text><text x="477" y="30" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">3.4%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.45s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="47" r="5" fill="#00ADD8"/><text x="201" y="48" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Go</text><text x="327" y="48" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">1.0%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.5s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="47" r="5" fill="#3572A5"/><text x="351" y="48" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Python</text><text x="477" y="48" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">0.4%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.55s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="65" r="5" fill="#4F5D95"/><text x="201" y="66" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">PHP</text><text x="327" y="66" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">0.3%</text><animate attributeName="opacity" from="0" to="1"
-          dur="0.4s" begin="0.6000000000000001s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="65" r="5" fill="#dea584"/><text x="351" y="66" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Rust</text><text x="477" y="66" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="end" dominant-baseline="middle">0.1%</text><animate attributeName="opacity" from="0" to="1"
+    <text x="100" y="57" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">JavaScript</text>
+    <text x="100" y="73" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#f1df5b" text-anchor="middle" dominant-baseline="middle">87.7%</text></g>
+    <g><g opacity="0"><circle cx="191" cy="11" r="5" fill="#f1e05a"/><text x="201" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">JavaScript</text><text x="327" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">88.2%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.3s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="11" r="5" fill="#b07219"/><text x="351" y="12" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Java</text><text x="477" y="12" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">4.4%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.35s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="29" r="5" fill="#00ADD8"/><text x="201" y="30" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Go</text><text x="327" y="30" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">3.0%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.4s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="29" r="5" fill="#555555"/><text x="351" y="30" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">C</text><text x="477" y="30" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">1.9%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.45s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="47" r="5" fill="#3572A5"/><text x="201" y="48" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Python</text><text x="327" y="48" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">1.1%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.5s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="47" r="5" fill="#4F5D95"/><text x="351" y="48" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">PHP</text><text x="477" y="48" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">0.8%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.55s" fill="freeze"/></g><g opacity="0"><circle cx="191" cy="65" r="5" fill="#dea584"/><text x="201" y="66" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Rust</text><text x="327" y="66" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">0.3%</text><animate attributeName="opacity" from="0" to="1"
+          dur="0.4s" begin="0.6000000000000001s" fill="freeze"/></g><g opacity="0"><circle cx="341" cy="65" r="5" fill="#89e051"/><text x="351" y="66" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#e6edf3" text-anchor="start" dominant-baseline="middle">Shell</text><text x="477" y="66" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="end" dominant-baseline="middle">0.2%</text><animate attributeName="opacity" from="0" to="1"
           dur="0.4s" begin="0.65s" fill="freeze"/></g></g>
     </g>
-    <text x="247.5" y="190" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d7b7b" text-anchor="middle" opacity="0.5">8 languages · 10,269 total commits</text>
+    <text x="247.5" y="190" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9d997b" text-anchor="middle" opacity="0.5">8 languages · 3,533 total commits</text>
   </g>
 </svg>
