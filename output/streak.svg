@@ -75,7 +75,7 @@
       keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
     </g>
     <g transform="translate(0, 56)">
-      <g opacity="0"><rect x="16" y="4" width="149" height="64" rx="8" fill="#201d25" stroke="#352d43" stroke-width="0.5" opacity="0.85"/><text x="90.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#d6895c" text-anchor="middle" dominant-baseline="middle">◎</text><text x="90.5" y="40" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">49</text><text x="90.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#877b9d" text-anchor="middle" letter-spacing="0.2">Total Contributions</text><animate attributeName="opacity" from="0" to="1"
+      <g opacity="0"><rect x="16" y="4" width="149" height="64" rx="8" fill="#201d25" stroke="#352d43" stroke-width="0.5" opacity="0.85"/><text x="90.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#d6895c" text-anchor="middle" dominant-baseline="middle">◎</text><text x="90.5" y="40" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="middle">52</text><text x="90.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#877b9d" text-anchor="middle" letter-spacing="0.2">Total Contributions</text><animate attributeName="opacity" from="0" to="1"
           dur="0.5s" begin="0.1s" fill="freeze" calcMode="spline"
           keySplines="0.4 0 0.2 1" keyTimes="0;1"/></g><g opacity="0"><rect x="173" y="4" width="149" height="64" rx="8" fill="#2d233f" stroke="#8b4dff" stroke-width="1" opacity="0.85"/><text x="247.5" y="20" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8b4dff" text-anchor="middle" dominant-baseline="middle" filter="url(#glow-filter)">⚑</text><text x="247.5" y="40" font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#8b4dff" text-anchor="middle" dominant-baseline="middle">1 days</text><text x="247.5" y="57" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#877b9d" text-anchor="middle" letter-spacing="0.2">Current Streak</text><rect x="173" y="4" width="149" height="64" rx="8"
           fill="none" stroke="#8b4dff" stroke-width="1" opacity="0">
@@ -87,7 +87,7 @@
           dur="0.5s" begin="0.3s" fill="freeze" calcMode="spline"
           keySplines="0.4 0 0.2 1" keyTimes="0;1"/></g><g><rect x="16" y="82" width="8" height="8" rx="1.5"
       fill="#cb974d" opacity="0">
-      <title>2027-01-01: 49 contributions</title>
+      <title>2027-01-01: 52 contributions</title>
       <animate attributeName="opacity" from="0" to="0.9"
             dur="0.3s" begin="0.4s" fill="freeze"/>
            <animate attributeName="height" from="0" to="8"
